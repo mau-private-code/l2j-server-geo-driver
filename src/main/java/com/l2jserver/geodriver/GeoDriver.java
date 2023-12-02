@@ -25,8 +25,8 @@ import java.nio.channels.FileChannel.MapMode;
 import java.nio.file.Path;
 import java.util.concurrent.atomic.AtomicReferenceArray;
 
-import com.l2jserver.geodriver.regions.NullRegion;
 import com.l2jserver.geodriver.regions.NormalRegion;
+import com.l2jserver.geodriver.regions.NullRegion;
 
 /**
  * Geo driver.
@@ -40,23 +40,23 @@ public final class GeoDriver {
 	private static final int WORLD_MIN_Y = -589824;
 	private static final int WORLD_MAX_Y = 458751;
 	
-	/** Regions in the world on the x axis */
+	/** Regions in the world on the x-axis */
 	public static final int GEO_REGIONS_X = 32;
-	/** Regions in the world on the y axis */
+	/** Regions in the world on the y-axis */
 	public static final int GEO_REGIONS_Y = 32;
 	/** Region in the world */
 	public static final int GEO_REGIONS = GEO_REGIONS_X * GEO_REGIONS_Y;
 	
-	/** Blocks in the world on the x axis */
+	/** Blocks in the world on the x-axis */
 	public static final int GEO_BLOCKS_X = GEO_REGIONS_X * NormalRegion.REGION_BLOCKS_X;
-	/** Blocks in the world on the y axis */
+	/** Blocks in the world on the y-axis */
 	public static final int GEO_BLOCKS_Y = GEO_REGIONS_Y * NormalRegion.REGION_BLOCKS_Y;
 	/** Blocks in the world */
 	public static final int GEO_BLOCKS = GEO_REGIONS * NormalRegion.REGION_BLOCKS;
 	
-	/** Cells in the world on the x axis */
+	/** Cells in the world on the x-axis */
 	public static final int GEO_CELLS_X = GEO_BLOCKS_X * Block.BLOCK_CELLS_X;
-	/** Cells in the world in the y axis */
+	/** Cells in the world in the y-axis */
 	public static final int GEO_CELLS_Y = GEO_BLOCKS_Y * Block.BLOCK_CELLS_Y;
 	
 	/** The regions array */
